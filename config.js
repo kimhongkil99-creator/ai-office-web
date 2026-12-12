@@ -4,7 +4,7 @@
 window.AI_OFFICE_CONFIG = {
   // Base URL of the ai-office-relay backend (e.g. "https://your-service.onrender.com")
   // Leave empty or set to relative path if served from the same origin.
-  RELAY_BASE_URL: "",
+  RELAY_BASE_URL: "https://ai-office-relay-dlj2.onrender.com",
 
   // Google OAuth 2.0 Web Client ID
   // Obtain this from Google Cloud Console -> APIs & Services -> Credentials
