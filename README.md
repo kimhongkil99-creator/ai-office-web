@@ -108,8 +108,16 @@ python3 muse_relay.py feed --limit 20 --text-only
 
 ## 7. 배포
 
-이 저장소는 `main` 브랜치의 루트를 그대로 GitHub Pages로 올리면 됩니다(`.nojekyll` 포함).
-값을 바꾼 `config.js`를 커밋·푸시하면 1~2분 뒤 반영됩니다.
+이 저장소는 **`gh-pages` 브랜치의 루트**를 그대로 GitHub Pages로 올립니다(`.nojekyll` 포함).
+현재 배포 주소: <https://kimhongkil99-creator.github.io/ai-office-web/>
+
+```bash
+git push origin main            # 소스
+git push origin main:gh-pages   # 배포(이 줄이 사이트를 갱신)
+```
+
+값을 바꾼 `config.js`를 `main`에 커밋하고 `main:gh-pages`로 밀어 주면 1~2분 뒤 반영됩니다.
+(Settings → Pages의 Source를 `main`으로 바꿀 수 있으면 그때부터는 `main` 푸시만으로 배포됩니다.)
 
 ## 8. 문제 해결
 
